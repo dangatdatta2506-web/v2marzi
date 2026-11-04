@@ -52,7 +52,7 @@ const faqs: { q: string; a: string }[] = [
   },
   {
     q: "Which payment methods can I use?",
-    a: "All payments run through Razorpay's secure checkout — UPI, debit and credit cards, net banking and wallets. Your card details never touch our servers.",
+    a: "All payments run through Razorpay's secure checkout — UPI, debit and credit cards, net banking and wallets. All orders are prepaid; we don't offer cash on delivery.",
   },
   {
     q: "Is my jewelry long-lasting?",
@@ -64,7 +64,7 @@ const faqs: { q: string; a: string }[] = [
   },
   {
     q: "What is your return policy?",
-    a: "Unworn pieces in original packaging can be returned within 7 days of delivery. Write to us on WhatsApp and we'll arrange a pickup.",
+    a: "Unworn pieces in original packaging can be returned within 7 days of delivery. Record an unboxing video of the sealed parcel — it's mandatory for every return request. Message us on WhatsApp and we'll arrange a pickup.",
   },
   {
     q: "Can I track my order?",
