@@ -14,7 +14,6 @@ import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
-import { DealPopup } from "@/components/deal-popup";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 
 
@@ -156,7 +155,6 @@ function RootComponent() {
               </main>
               <SiteFooter />
             </div>
-            <DealPopup />
             <WhatsAppButton />
             <Toaster />
 
