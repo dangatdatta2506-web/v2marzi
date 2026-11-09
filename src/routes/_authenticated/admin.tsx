@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useEffect, useState } from "react";
 import { toast } from "sonner";
+import { Button } from "@/components/ui/button";
 import { useAuth } from "@/hooks/use-auth";
 import { supabase } from "@/integrations/supabase/client";
 import { inr } from "@/lib/products";
@@ -89,6 +90,20 @@ function AdminPage() {
 
   if (loading || status.isLoading) {
     return <div className="mx-auto max-w-6xl px-5 py-12 sm:py-20 text-sm">Loading…</div>;
+  }
+
+  if (status.isError) {
+    return (
+      <div className="mx-auto max-w-2xl px-5 py-28 text-center">
+        <h1 className="font-display text-4xl">Access check unavailable</h1>
+        <p className="mt-3 text-sm text-muted-foreground">
+          We couldn’t confirm your staff access. Please check the Vercel environment settings and try again.
+        </p>
+        <Button className="mt-6" variant="outline" onClick={() => void status.refetch()}>
+          Try again
+        </Button>
+      </div>
+    );
   }
 
   if (!status.data?.isStaff) {
